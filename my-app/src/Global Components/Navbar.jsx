@@ -4,7 +4,7 @@ function Navbar() {
   return (
     <div>
       <nav>
-        <div className="logo">
+        <div className="logoh">
           <img src="../Meubel House_Logos-05.svg" alt="Furniro" />
           <h1>Furniro</h1>
         </div>

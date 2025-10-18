@@ -5,6 +5,7 @@ function Hero() {
     <div>
       <section className='hero'>
         <div className='hero-content'>
+          
         </div>
       </section>
     </div>
