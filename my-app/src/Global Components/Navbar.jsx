@@ -1,5 +1,5 @@
 import React from "react";
-
+import { Link } from 'react-router-dom'
 function Navbar() {
   return (
     <div>
@@ -11,8 +11,8 @@ function Navbar() {
 
         <div className="navbar">
           <ul>
-            <li>Home</li>
-            <li>Shop</li>
+            <Link style={{textDecoration:'none', color:'black'}}   to={'/'} ><li>Home</li></Link>
+            <Link  style={{textDecoration:'none', color:'black'}} to={'/ShopPage'}><li>Shop</li></Link>
             <li>About</li>
             <li>Contact</li>
           </ul>
